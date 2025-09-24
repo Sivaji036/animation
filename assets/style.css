@@ -1,0 +1,35 @@
+.power{
+  width: 100vw;
+  height:100vh;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  animation-name:og;
+
+}
+@keyframes og
+{
+from{
+  transform: translate(100px);
+}
+to{
+  transform: translate(-100px);
+}
+
+
+}
+
+
+
+
+
+span{
+  width: 100px;
+  height: 100px;
+  background-color: yellow;
+  display: inline-block;
+  border-radius: 100%;
+
+}
